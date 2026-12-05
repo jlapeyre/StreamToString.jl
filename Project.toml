@@ -3,8 +3,12 @@ uuid = "dc918f9c-79cc-42e6-85f1-d8b9b09632f4"
 authors = ["John Lapeyre <jlapeyre@users.noreply.github.com> and contributors"]
 version = "0.1.1"
 
+[deps]
+Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
+
 [compat]
 Aqua = "0.8"
+Logging = "< 0.0.1, 1"
 Test = "1"
 julia = "1.1"
 
